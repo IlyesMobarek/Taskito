@@ -1,7 +1,7 @@
 package taskito;
 
 abstract class Tache {
-    private final String nom;
+    private String nom;
     private boolean faite;
 
     Tache(String nom){
@@ -21,6 +21,6 @@ abstract class Tache {
     }
 
    public abstract String description();
-
+    public abstract String getDescription();
 }
 

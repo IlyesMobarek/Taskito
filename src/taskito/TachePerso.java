@@ -11,4 +11,8 @@ public class TachePerso extends Tache{
       public String description(){
         return " Taskito Perso : " + getNom()+ " - " + description +" est "+ (isFaite() ? " Réalisée ":"Non realisée ");
       }
+
+      public String getDescription(){
+        return description;
+      }
 }
